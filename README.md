@@ -1,99 +1,42 @@
-# Mohamed Mostafa Shaban - AI Solutions Engineer & Business Intelligence Engineer 🚀
+# Mohamed Mustafa Shaban
 
-[![Email](https://img.shields.io/badge/Email-mohamedmshaban99@gmail.com-blue?style=flat&logo=gmail)](mailto:mohamedmshaban99@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=flat&logo=linkedin)](https://linkedin.com/in/mohamedmustafashaban)
-[![GitHub](https://img.shields.io/badge/GitHub-ENGMohamedMustafa-black?style=flat&logo=github)](https://github.com/ENGMohamedMustafa)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-orange?style=flat&logo=vercel)](https://my-portfoli-l4n9.vercel.app)
-[![Kaggle](https://img.shields.io/badge/Kaggle-Profile-blue?style=flat&logo=kaggle)](https://www.kaggle.com/mohamedmustafashaban)
+## AI Engineer | Data & AI Instructor
 
----
+I build practical AI and data solutions — and teach others to do the same. Since 2022, I have trained **2,000+ learners** in artificial intelligence, machine learning, and data analytics, with a focus on turning complex concepts into working, real-world projects.
 
-## 👨‍💻 About Me
-
-I'm Mohamed, an AI Engineer & Business Intelligence Specialist with over 4 years of experience in:  
-- 🧠 Artificial Intelligence & Deep Learning  
-- 💡 Business Intelligence & Data Strategy  
-- 📊 Data Visualization & Analytics  
-- 🧾 Document Understanding & OCR Solutions  
-- 🤖 LLMs, Chatbots & Generative AI  
-
-I create solutions that drive business decisions, operational efficiency, and intelligent automation.
+**[Portfolio](https://mohamed-mustafa.vercel.app)** · **[LinkedIn](https://linkedin.com/in/mohamedmustafashaban)** · **[Kaggle](https://www.kaggle.com/mohamedmustafashaban)** · **[Email me](mailto:mohamedmshaban99@gmail.com)**
 
 ---
 
-## 🎓 Education
+## About
 
-🎓 **Bachelor’s in Computer and Control Engineering**  
-🏫 Higher Institute of Engineering and Technology, Kafr El-Sheikh  
-📆 *Graduated: April 2023*  
-🏆 *Graduation Project:* Real-Time Violence Detection using Deep Learning (Score: 100%)
+I am Mohamed Mustafa, an AI Engineer and Data & AI Instructor based in Egypt. My work sits at the intersection of **large language models (LLMs), natural language processing (NLP), and optical character recognition (OCR)** on the AI side, and **SQL and Power BI** on the data and business-intelligence side. I care about solutions that are not only technically sound, but also clear, usable, and valuable to the people who rely on them.
 
----
+## What I Do
 
-## 💼 Professional Experience
+- **LLM & NLP solutions** — practical applications built around large language models and natural language processing.
+- **OCR & document intelligence** — extracting and structuring information from documents and images.
+- **Machine learning & deep learning** — end-to-end models, from data preparation to evaluation and deployment.
+- **Data analytics & BI** — SQL-driven analysis and Power BI dashboards that support better decisions.
+- **AI & data training** — structured, hands-on instruction for individuals and teams.
 
-### 🔸 AI Solutions Engineer – Freelance & Research (2024 – Present)
-- Built AI solutions for real-time document Q&A and multilingual chatbots.
-- Integrated Gemini, LLaMA, and RAG pipelines for enterprise search and automation.
+## Teaching & Training
 
-### 🔸 BI Developer & Data Analyst (2022 – Present)
-- Designed Power BI dashboards for sales, churn, and HR metrics.
-- Built data pipelines in SQL & Python to automate reporting processes.
+Since 2022, I have taught **2,000+ learners** through training programs and institutions including **eyouth, Elharefa, AMIT, and YAT**. My teaching emphasizes project-based learning: learners leave with skills they can demonstrate, not just theory they have heard.
 
-### 🔸 ML & AI Instructor – AMIT Learning & Freelance (2023 – 2025)
-- Taught AI/ML, NLP, and CV to professionals. Developed hands-on labs and project-based learning.
+## Highlights
 
----
+- 🏆 **Kaggle — Top 4%** competitor.
+- 🎓 **GPA 3.6**.
+- 👨‍🏫 **2,000+ learners** trained since 2022.
+- ☁️ Completed **AWS machine-learning coursework on Coursera** (Coursera course certificates).
 
-## 🛠️ Core Skills
+## Core Skills
 
-### ⚙️ Programming & ML Tools
-![Python](https://img.shields.io/badge/Python-Expert-yellow?style=for-the-badge&logo=python)
-![SQL](https://img.shields.io/badge/SQL-Advanced-blue?style=for-the-badge&logo=mysql)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-Advanced-orange?style=for-the-badge&logo=tensorflow)
-![PyTorch](https://img.shields.io/badge/PyTorch-Advanced-red?style=for-the-badge&logo=pytorch)
-![FastAPI](https://img.shields.io/badge/FastAPI-Advanced-green?style=for-the-badge&logo=fastapi)
+`Python` · `Machine Learning` · `Deep Learning` · `LLMs` · `NLP` · `OCR` · `SQL` · `Power BI` · `Data Analytics` · `Business Intelligence`
 
-### 📊 Business Intelligence & Data Tools
-![Power BI](https://img.shields.io/badge/Power--BI-Advanced-yellow?style=for-the-badge&logo=powerbi)
-![Tableau](https://img.shields.io/badge/Tableau-Intermediate-orange?style=for-the-badge&logo=tableau)
-![Excel](https://img.shields.io/badge/Excel-Advanced-green?style=for-the-badge&logo=microsoft-excel)
-![Google Sheets](https://img.shields.io/badge/Google--Sheets-Advanced-lightgreen?style=for-the-badge&logo=googlesheets)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Intermediate-blue?style=for-the-badge&logo=postgresql)
+## Work With Me
 
-### ☁️ Cloud & Deployment
-![AWS](https://img.shields.io/badge/AWS-ML--Specialty-orange?style=for-the-badge&logo=amazonaws)
-![Docker](https://img.shields.io/badge/Docker-Intermediate-blue?style=for-the-badge&logo=docker)
-![Streamlit](https://img.shields.io/badge/Streamlit-Dashboarding-red?style=for-the-badge&logo=streamlit)
+Looking for an AI solution, a data/BI project, or AI & data training for yourself or your team?
 
----
-
-## 🧠 AI & BI Use Cases
-
-| Domain | Description |
-|--------|-------------|
-| **Churn Prediction** | Identified customer retention factors using Random Forest + SHAP |
-| **Sales Forecasting** | Used ARIMA/LSTM to forecast e-commerce trends |
-| **HR Analytics** | Built BI dashboards to analyze attrition and recruitment |
-| **Real-Time OCR QA** | Combined RAG + OCR + Gemini for document analysis |
-| **Fraud Detection** | Used Isolation Forests & Autoencoders for financial anomalies |
-| **Marketing Intelligence** | Designed Power BI + SQL dashboards for campaign performance |
-
----
-
-## 📜 Certifications
-
-- 🧠 AWS Certified Machine Learning – Specialty  
-- 📊 Business Intelligence Analyst Mastery  
-- 🟣 Deep Learning Specialization – Coursera  
-- 🟢 Generative AI with LLMs – DeepLearning.AI  
-- 🔵 IBM Data Science Professional Certificate  
-- 📈 SQL, Excel & Power BI for Analytics
-
----
-
-## 📬 Let’s Connect
-
-I’m open to freelance/remote opportunities in AI, BI, and data-driven strategy. Let's collaborate and build impactful systems!
-
-📩 [mohamedmshaban99@gmail.com](mailto:mohamedmshaban99@gmail.com)
+**Let's talk:** [mohamedmshaban99@gmail.com](mailto:mohamedmshaban99@gmail.com) · [LinkedIn](https://linkedin.com/in/mohamedmustafashaban) · [Portfolio](https://mohamed-mustafa.vercel.app)
