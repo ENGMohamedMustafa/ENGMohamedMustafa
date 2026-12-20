@@ -2,7 +2,7 @@
 
 ## AI Engineer | Data & AI Instructor
 
-I build practical AI and data solutions — and teach others to do the same. Since 2022, I have trained **2,000+ learners** in artificial intelligence, machine learning, and data analytics, with a focus on turning complex concepts into working, real-world projects.
+I build practical AI and data solutions — and teach others to do the same. Since 2022, I have trained **2,000+ learners** in artificial intelligence, machine learning, and data analytics, with a focus on turning complex concepts into practical, project-based skills.
 
 **[Portfolio](https://mohamed-mustafa.vercel.app)** · **[LinkedIn](https://linkedin.com/in/mohamedmustafashaban)** · **[Kaggle](https://www.kaggle.com/mohamedmustafashaban)** · **[Email me](mailto:mohamedmshaban99@gmail.com)**
 
@@ -22,11 +22,11 @@ I am Mohamed Mustafa, an AI Engineer and Data & AI Instructor based in Egypt. My
 
 ## Teaching & Training
 
-Since 2022, I have taught **2,000+ learners** through training programs and institutions including **eyouth, Elharefa, AMIT, and YAT**. My teaching emphasizes project-based learning: learners leave with skills they can demonstrate, not just theory they have heard.
+Since 2022, I have taught **2,000+ learners** through training programs and institutions including **Digilians, Career180, eyouth, Elharefa, AMIT, and YAT**. My teaching emphasizes project-based learning: learners leave with skills they can demonstrate, not just theory they have heard.
 
 ## Highlights
 
-- 🏆 **Kaggle — Top 4%** competitor.
+- 🏆 **Kaggle Notebooks Expert** — 4 medals.
 - 🎓 **GPA 3.6**.
 - 👨‍🏫 **2,000+ learners** trained since 2022.
 - ☁️ Completed **AWS machine-learning coursework on Coursera** (Coursera course certificates).
